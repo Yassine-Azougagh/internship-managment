@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    
+    <!-- Style -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Gestion Des Stagiaires</title>
+  </head>
+  <body>
+  
+
+  <div class="content">
+    
+    <div class="container">
+      <div class="row align-items-stretch no-gutters contact-wrap">
+        <div class="col-md-11"  style="padding-bottom: 20px;margin: 1rem 0 0 3rem;">
+          <div class="form h-100">
+            <img src="./img/OCP_Group.svg.png" alt="OCP Groupe" id="ocp_png">
+            <h3 id="title">Formulaire de stage</h3>
+            <form class="mb-5" method="post" id="contactForm" name="contactForm">
+              <div class="row">
+                <div class="col-md-6 form-group mb-5">
+                  <label for="" class="col-form-label">Nom *</label>
+                  <input type="text" class="form-control" name="nom" id="name" placeholder="Nom de stagiaire">
+                </div>
+                <div class="col-md-6 form-group mb-5">
+                  <label for="" class="col-form-label">Prenom *</label>
+                  <input type="text" class="form-control" name="prenom" id="name" placeholder="Prénom de stagiaire">
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-md-6 form-group mb-5">
+                  <label for="" class="col-form-label">CNI *</label>
+                  <input type="text" class="form-control" name="cni" id="name" placeholder="Numéro d'identité National">
+                </div>
+                <div class="col-md-6 form-group mb-5">
+                  <label for="" class="col-form-label">Etablissement *</label>
+                  <input type="text" class="form-control" name="ecole" id="name" placeholder="">
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-md-6 form-group mb-5">
+                  <label for="" class="col-form-label">Année d'étude dans le cycle *</label><br>
+                  <select name="liste_des_années" id="">
+                    <option value="1ère Année de Cycle Préparatoire">1ère Année de Cycle Préparatoire</option>
+                    <option value="2ème Année de Cycle Préparatoire">2ème Année de Cycle Préparatoire</option>
+                    <option value="1ère Année de Cycle Ingénieur">1ère Année de Cycle Ingénieur</option>
+                    <option value="2ème Année de Cycle Ingénieur">2ème Année de Cycle Ingénieur</option>
+                    <option value="3ème Année de Cycle Ingénieur">3ème Année de Cycle Ingénieur</option>
+                  </select>  
+                </div>
+                <div class="col-md-6 form-group mb-5">
+                  <label for="" class="col-form-label">Spécialité *</label>
+                  <input type="text" class="form-control" name="special" id="name" placeholder="">
+                </div>
+              </div>
+
+              <div class="row">
+                <div class="col-md-6 form-group mb-5">
+                  <label for="" class="col-form-label">Période de stage *</label><br>
+                  <label for="date_depart">De : </label><input type="date" class="form-control" name="date1" id="date_depart"  placeholder="">
+                </div>
+                <div class="col-md-6 form-group mb-5">
+                  <label for="" class="col-form-label"> </label><br>
+                  <label for="date_fin">à : </label><input type="date" class="form-control" name="date2" id="date_fin"  placeholder="">
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-md-6 form-group mb-5">
+                  <label for="" class="col-form-label">Direction d'accueil *</label>
+                  <input type="text" class="form-control" name="direction" id="phone"  placeholder="">
+                </div>
+                <div class="col-md-6 form-group mb-5">
+                  <label for="" class="col-form-label">Entité d'accueil *</label>
+                  <input type="text" class="form-control" name="entité" id="company"  placeholder="">
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-md-6 form-group mb-5">
+                  <label for="" class="col-form-label">Parrain de stage *</label>
+                  <input type="text" class="form-control" name="parrain" id="phone"  placeholder="">
+                </div>
+                <div class="col-md-6 form-group mb-5">
+                  <label for="" class="col-form-label">Hébergement et restauration *</label>
+                  <input type="text" class="form-control" name="besoin" id="company"  value="à la charge des stagiaires.">
+                </div>
+              </div>
+              <div class="row">
+                <div class="col-md-12 form-group">
+                  <input type="button" value="Enregistrer" class="btn btn-primary rounded-0 py-2 px-4" id="saveBtn">
+                  <span class="submitting"></span>
+                  <input type="reset" value="Effacer" class="btn btn-danger rounded-0 py-2 px-4">
+                  <input type="button" value="Récupérer" class="btn btn-success rounded-0 py-2 px-4" id="recovrBtn">
+                </div>
+              </div>
+              <p id="error__word_msg" style="color: red;"></p>
+              <p id="error__excel_msg" style="color: red;"></p>
+              <footer>
+                <p id="sign">Created By A.Yassine</p>
+              </footer>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+  </body>
+</html>
